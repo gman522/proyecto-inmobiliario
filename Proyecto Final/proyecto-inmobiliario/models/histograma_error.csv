@@ -1,0 +1,64 @@
+Modelo,Segmento,Tramo_error,Tramo_orden,Porcentaje
+Regresión lineal simple (sup. construida),Todas,< −50%,0,0.13320525136087097
+Regresión lineal simple (sup. construida),Todas,−50 a −30%,1,0.09798270893371758
+Regresión lineal simple (sup. construida),Todas,−30 a −10%,2,0.08677553634325968
+Regresión lineal simple (sup. construida),Todas,−10 a +10%,3,0.05891770733269292
+Regresión lineal simple (sup. construida),Todas,+10 a +30%,4,0.04354787063720781
+Regresión lineal simple (sup. construida),Todas,+30 a +50%,5,0.04258725584373999
+Regresión lineal simple (sup. construida),Todas,> +50%,6,0.5369836695485111
+Regresión lineal simple (sup. construida),Promedio (< 15 mil UF),< −50%,0,0.0
+Regresión lineal simple (sup. construida),Promedio (< 15 mil UF),−50 a −30%,1,0.024380333197887037
+Regresión lineal simple (sup. construida),Promedio (< 15 mil UF),−30 a −10%,2,0.11011783827712313
+Regresión lineal simple (sup. construida),Promedio (< 15 mil UF),−10 a +10%,3,0.07476635514018691
+Regresión lineal simple (sup. construida),Promedio (< 15 mil UF),+10 a +30%,4,0.05526208858187728
+Regresión lineal simple (sup. construida),Promedio (< 15 mil UF),+30 a +50%,5,0.05404307192198293
+Regresión lineal simple (sup. construida),Promedio (< 15 mil UF),> +50%,6,0.6814303128809427
+Regresión lineal simple (sup. construida),Alto valor (≥ 15 mil UF),< −50%,0,0.6283987915407855
+Regresión lineal simple (sup. construida),Alto valor (≥ 15 mil UF),−50 a −30%,1,0.3716012084592145
+Regresión lineal simple (sup. construida),Alto valor (≥ 15 mil UF),−30 a −10%,2,0.0
+Regresión lineal simple (sup. construida),Alto valor (≥ 15 mil UF),−10 a +10%,3,0.0
+Regresión lineal simple (sup. construida),Alto valor (≥ 15 mil UF),+10 a +30%,4,0.0
+Regresión lineal simple (sup. construida),Alto valor (≥ 15 mil UF),+30 a +50%,5,0.0
+Regresión lineal simple (sup. construida),Alto valor (≥ 15 mil UF),> +50%,6,0.0
+Random Forest único,Todas,< −50%,0,0.011847582452769772
+Random Forest único,Todas,−50 a −30%,1,0.04963176432917067
+Random Forest único,Todas,−30 a −10%,2,0.1962856227985911
+Random Forest único,Todas,−10 a +10%,3,0.4031380083253282
+Random Forest único,Todas,+10 a +30%,4,0.1898815241754723
+Random Forest único,Todas,+30 a +50%,5,0.06724303554274735
+Random Forest único,Todas,> +50%,6,0.08197246237592058
+Random Forest único,Promedio (< 15 mil UF),< −50%,0,0.00650142218610321
+Random Forest único,Promedio (< 15 mil UF),−50 a −30%,1,0.04550995530272247
+Random Forest único,Promedio (< 15 mil UF),−30 a −10%,2,0.18407151564404714
+Random Forest único,Promedio (< 15 mil UF),−10 a +10%,3,0.39821210889882164
+Random Forest único,Promedio (< 15 mil UF),+10 a +30%,4,0.19626168224299065
+Random Forest único,Promedio (< 15 mil UF),+30 a +50%,5,0.07192198293376677
+Random Forest único,Promedio (< 15 mil UF),> +50%,6,0.09752133279154815
+Random Forest único,Alto valor (≥ 15 mil UF),< −50%,0,0.03172205438066465
+Random Forest único,Alto valor (≥ 15 mil UF),−50 a −30%,1,0.0649546827794562
+Random Forest único,Alto valor (≥ 15 mil UF),−30 a −10%,2,0.24169184290030213
+Random Forest único,Alto valor (≥ 15 mil UF),−10 a +10%,3,0.4214501510574018
+Random Forest único,Alto valor (≥ 15 mil UF),+10 a +30%,4,0.1661631419939577
+Random Forest único,Alto valor (≥ 15 mil UF),+30 a +50%,5,0.04984894259818731
+Random Forest único,Alto valor (≥ 15 mil UF),> +50%,6,0.02416918429003021
+Dos modelos (promedio + alto valor),Todas,< −50%,0,0.012808197246237591
+Dos modelos (promedio + alto valor),Todas,−50 a −30%,1,0.05027217419148255
+Dos modelos (promedio + alto valor),Todas,−30 a −10%,2,0.2026897214217099
+Dos modelos (promedio + alto valor),Todas,−10 a +10%,3,0.40089657380723664
+Dos modelos (promedio + alto valor),Todas,+10 a +30%,4,0.19404418828049952
+Dos modelos (promedio + alto valor),Todas,+30 a +50%,5,0.06980467499199487
+Dos modelos (promedio + alto valor),Todas,> +50%,6,0.06948447006083894
+Dos modelos (promedio + alto valor),Promedio (< 15 mil UF),< −50%,0,0.007314099959366111
+Dos modelos (promedio + alto valor),Promedio (< 15 mil UF),−50 a −30%,1,0.04469727752945957
+Dos modelos (promedio + alto valor),Promedio (< 15 mil UF),−30 a −10%,2,0.18732222673709875
+Dos modelos (promedio + alto valor),Promedio (< 15 mil UF),−10 a +10%,3,0.39455505891913856
+Dos modelos (promedio + alto valor),Promedio (< 15 mil UF),+10 a +30%,4,0.20804550995530272
+Dos modelos (promedio + alto valor),Promedio (< 15 mil UF),+30 a +50%,5,0.07557903291344982
+Dos modelos (promedio + alto valor),Promedio (< 15 mil UF),> +50%,6,0.08248679398618448
+Dos modelos (promedio + alto valor),Alto valor (≥ 15 mil UF),< −50%,0,0.03323262839879154
+Dos modelos (promedio + alto valor),Alto valor (≥ 15 mil UF),−50 a −30%,1,0.07099697885196375
+Dos modelos (promedio + alto valor),Alto valor (≥ 15 mil UF),−30 a −10%,2,0.2598187311178248
+Dos modelos (promedio + alto valor),Alto valor (≥ 15 mil UF),−10 a +10%,3,0.4244712990936556
+Dos modelos (promedio + alto valor),Alto valor (≥ 15 mil UF),+10 a +30%,4,0.1419939577039275
+Dos modelos (promedio + alto valor),Alto valor (≥ 15 mil UF),+30 a +50%,5,0.04833836858006042
+Dos modelos (promedio + alto valor),Alto valor (≥ 15 mil UF),> +50%,6,0.021148036253776436

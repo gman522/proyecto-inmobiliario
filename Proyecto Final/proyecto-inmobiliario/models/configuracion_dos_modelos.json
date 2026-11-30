@@ -1,0 +1,23 @@
+{
+  "umbral_alto_uf": 15000,
+  "limite_promedio_uf": 25000,
+  "limite_alto_uf": 10000,
+  "prob_corte": 0.8,
+  "n_prueba": 3123,
+  "n_entrenamiento": 12441,
+  "version_sklearn": "1.9.0",
+  "rango_promedio": [
+    0.7074151205538457,
+    1.3174624446194465
+  ],
+  "rango_alto": [
+    0.7451799621054943,
+    1.256353578450984
+  ],
+  "clasificador": {
+    "accuracy": 0.941082292667307,
+    "precision": 0.940959409594096,
+    "recall": 0.770392749244713,
+    "roc_auc": 0.9846843385208037
+  }
+}
